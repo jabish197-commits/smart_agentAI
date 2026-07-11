@@ -1,0 +1,297 @@
+/* =========================================
+   ShopTalk AI - Image Recognition
+=========================================*/
+
+.image-recognition-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.image-recognition-hero{
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.image-recognition-hero span{
+  display:inline-flex;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.image-recognition-hero h1{
+  max-width:820px;
+  margin:20px 0 28px;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+  font-weight:800;
+}
+
+.image-recognition-form{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 160px;
+  gap:14px;
+  max-width:900px;
+}
+
+.image-recognition-form input{
+  min-height:58px;
+  width:100%;
+  border:0;
+  outline:0;
+  border-radius:8px;
+  padding:0 18px;
+  color:#111827;
+  font-size:16px;
+}
+
+.image-recognition-form button{
+  min-height:58px;
+  border:0;
+  border-radius:8px;
+  background:#16a34a;
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.image-recognition-form button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+
+.image-recognition-state,
+.image-recognition-result,
+.image-recognition-products{
+  margin-top:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.image-recognition-state{
+  padding:22px;
+  color:#334155;
+  font-weight:700;
+}
+
+.image-recognition-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.image-recognition-result{
+  display:grid;
+  grid-template-columns:360px minmax(0,1fr);
+  gap:24px;
+  padding:24px;
+}
+
+.image-recognition-preview{
+  aspect-ratio:1/1;
+  border-radius:8px;
+  overflow:hidden;
+  background:#eff6ff;
+}
+
+.image-recognition-preview img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.image-recognition-title{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+}
+
+.image-recognition-title > svg{
+  width:60px;
+  height:60px;
+  flex:0 0 60px;
+  padding:16px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+}
+
+.image-recognition-title h2{
+  color:#0f172a;
+  font-size:30px;
+  line-height:1.2;
+  font-weight:800;
+}
+
+.image-recognition-title p{
+  margin-top:10px;
+  color:#475569;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.image-recognition-meta{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+
+.image-recognition-meta div{
+  padding:18px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#f8fafc;
+}
+
+.image-recognition-meta strong{
+  display:block;
+  color:#0f172a;
+  font-size:20px;
+  font-weight:800;
+  word-break:break-word;
+}
+
+.image-recognition-meta span{
+  display:block;
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  font-weight:700;
+}
+
+.image-recognition-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:22px;
+}
+
+.image-recognition-tags span{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:9px 12px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+  font-size:14px;
+  font-weight:800;
+}
+
+.image-recognition-products{
+  padding:26px;
+}
+
+.image-recognition-products h2{
+  color:#0f172a;
+  font-size:28px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+.image-recognition-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.image-recognition-card{
+  min-height:150px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:18px;
+  padding:20px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#fff;
+}
+
+.image-recognition-card h3{
+  color:#111827;
+  font-size:19px;
+  line-height:1.35;
+  font-weight:800;
+}
+
+.image-recognition-card p{
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  line-height:1.5;
+}
+
+.image-recognition-card-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+.image-recognition-card-meta strong{
+  color:#16a34a;
+  font-size:20px;
+}
+
+.image-recognition-card-meta span{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  color:#f59e0b;
+  font-weight:800;
+}
+
+@media(max-width:1100px){
+
+  .image-recognition-result{
+    grid-template-columns:1fr;
+  }
+
+  .image-recognition-preview{
+    max-width:460px;
+  }
+
+  .image-recognition-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media(max-width:760px){
+
+  .image-recognition-page{
+    padding:90px 5% 70px;
+  }
+
+  .image-recognition-hero,
+  .image-recognition-result,
+  .image-recognition-products{
+    padding:24px;
+  }
+
+  .image-recognition-form,
+  .image-recognition-meta,
+  .image-recognition-grid{
+    grid-template-columns:1fr;
+  }
+
+  .image-recognition-title{
+    flex-direction:column;
+  }
+
+}

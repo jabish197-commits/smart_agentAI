@@ -1,0 +1,282 @@
+/* =========================================
+   ShopTalk AI - AI Dashboard
+=========================================*/
+
+.ai-dashboard-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.ai-dashboard-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 140px;
+  gap:32px;
+  align-items:center;
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.ai-dashboard-badge{
+  display:inline-flex;
+  align-items:center;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.ai-dashboard-hero h1{
+  margin:20px 0 14px;
+  font-size:clamp(36px,5vw,58px);
+  line-height:1.05;
+  font-weight:800;
+}
+
+.ai-dashboard-hero p{
+  max-width:760px;
+  color:#dbeafe;
+  font-size:18px;
+  line-height:1.8;
+}
+
+.ai-dashboard-hero-icon{
+  width:140px;
+  height:140px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:#fff;
+  color:#2563eb;
+  font-size:62px;
+}
+
+.ai-dashboard-state{
+  margin-top:28px;
+  padding:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  color:#334155;
+  font-size:17px;
+  font-weight:600;
+  box-shadow:0 14px 40px rgba(15,23,42,.08);
+}
+
+.ai-dashboard-actions{
+  margin-top:24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  padding:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.ai-dashboard-actions h2{
+  color:#0f172a;
+  font-size:24px;
+  line-height:1.25;
+  font-weight:800;
+}
+
+.ai-dashboard-actions p{
+  max-width:780px;
+  margin-top:8px;
+  color:#64748b;
+  font-size:15px;
+  line-height:1.7;
+}
+
+.ai-dashboard-actions button{
+  min-height:52px;
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border:0;
+  border-radius:8px;
+  padding:0 22px;
+  background:#2563eb;
+  color:#fff;
+  font-weight:800;
+  cursor:pointer;
+  white-space:nowrap;
+}
+
+.ai-dashboard-actions button:disabled{
+  opacity:.72;
+  cursor:not-allowed;
+}
+
+.ai-dashboard-action-success,
+.ai-dashboard-action-error{
+  display:inline-flex;
+  margin-top:12px;
+  font-size:14px;
+  font-weight:800;
+}
+
+.ai-dashboard-action-success{
+  color:#16a34a;
+}
+
+.ai-dashboard-action-error{
+  color:#be123c;
+}
+
+.syncing{
+  animation:dashboardSpin .9s linear infinite;
+}
+
+.ai-dashboard-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.ai-dashboard-stats{
+  margin-top:28px;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+
+.ai-dashboard-stat{
+  min-height:128px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:22px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.ai-dashboard-stat-icon,
+.ai-dashboard-tool-icon{
+  width:54px;
+  height:54px;
+  flex:0 0 54px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+  font-size:24px;
+}
+
+.ai-dashboard-stat strong{
+  display:block;
+  color:#0f172a;
+  font-size:34px;
+  line-height:1;
+  font-weight:800;
+}
+
+.ai-dashboard-stat span{
+  display:block;
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  font-weight:700;
+}
+
+.ai-dashboard-tools{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+
+.ai-dashboard-tool{
+  min-height:220px;
+  padding:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.ai-dashboard-tool h2{
+  margin:22px 0 10px;
+  color:#111827;
+  font-size:22px;
+  line-height:1.25;
+  font-weight:800;
+}
+
+.ai-dashboard-tool p{
+  color:#64748b;
+  font-size:15px;
+  line-height:1.7;
+}
+
+@keyframes dashboardSpin{
+  to{
+    transform:rotate(360deg);
+  }
+}
+
+@media(max-width:1100px){
+
+  .ai-dashboard-stats,
+  .ai-dashboard-tools{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media(max-width:760px){
+
+  .ai-dashboard-page{
+    padding:90px 5% 70px;
+  }
+
+  .ai-dashboard-hero{
+    grid-template-columns:1fr;
+    padding:28px;
+  }
+
+  .ai-dashboard-hero-icon{
+    width:96px;
+    height:96px;
+    font-size:44px;
+  }
+
+  .ai-dashboard-actions{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .ai-dashboard-actions button{
+    width:100%;
+  }
+
+  .ai-dashboard-stats,
+  .ai-dashboard-tools{
+    grid-template-columns:1fr;
+  }
+
+  .ai-dashboard-stat,
+  .ai-dashboard-tool{
+    padding:20px;
+  }
+
+}

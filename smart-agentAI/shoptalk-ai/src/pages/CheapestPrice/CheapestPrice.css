@@ -1,0 +1,308 @@
+/* =========================================
+   ShopTalk AI - Cheapest Price
+=========================================*/
+
+.cheapest-price-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.cheapest-price-hero{
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.cheapest-price-hero span{
+  display:inline-flex;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.cheapest-price-hero h1{
+  max-width:860px;
+  margin:20px 0 28px;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+  font-weight:800;
+}
+
+.cheapest-price-id-form{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 160px;
+  gap:14px;
+  max-width:820px;
+}
+
+.cheapest-price-id-form input,
+.cheapest-price-filter-form input{
+  min-height:56px;
+  width:100%;
+  border:0;
+  outline:0;
+  border-radius:8px;
+  padding:0 16px;
+  color:#111827;
+  font-size:15px;
+  background:#fff;
+}
+
+.cheapest-price-id-form button,
+.cheapest-price-filter-form button{
+  min-height:56px;
+  border:0;
+  border-radius:8px;
+  background:#16a34a;
+  color:#fff;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.cheapest-price-id-form button:disabled,
+.cheapest-price-filter-form button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+
+.cheapest-price-state,
+.cheapest-price-result,
+.cheapest-price-discovery{
+  margin-top:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.cheapest-price-state{
+  padding:22px;
+  color:#334155;
+  font-weight:700;
+}
+
+.cheapest-price-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.cheapest-price-result{
+  padding:26px;
+}
+
+.cheapest-price-summary{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+}
+
+.cheapest-price-summary > svg{
+  width:62px;
+  height:62px;
+  flex:0 0 62px;
+  padding:17px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+}
+
+.cheapest-price-summary h2,
+.cheapest-price-discovery h2{
+  color:#0f172a;
+  font-size:28px;
+  font-weight:800;
+}
+
+.cheapest-price-summary p{
+  margin-top:10px;
+  color:#475569;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.cheapest-price-metrics{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.cheapest-price-metrics div{
+  padding:20px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#f8fafc;
+}
+
+.cheapest-price-metrics strong{
+  display:block;
+  color:#16a34a;
+  font-size:26px;
+  font-weight:800;
+}
+
+.cheapest-price-metrics span{
+  display:block;
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  font-weight:700;
+}
+
+.cheapest-price-offers{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+
+.cheapest-price-offers article{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:16px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#fff;
+}
+
+.cheapest-price-offers strong{
+  color:#0f172a;
+  font-size:15px;
+}
+
+.cheapest-price-offers span{
+  color:#16a34a;
+  font-size:18px;
+  font-weight:800;
+}
+
+.cheapest-price-discovery{
+  padding:26px;
+}
+
+.cheapest-price-filter-form{
+  margin-top:20px;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:14px;
+}
+
+.cheapest-price-filter-form input{
+  border:1px solid #e5e7eb;
+}
+
+.cheapest-price-grid{
+  margin-top:22px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.cheapest-price-card{
+  min-height:220px;
+  padding:22px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#fff;
+}
+
+.cheapest-price-card-icon{
+  width:52px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+  font-size:22px;
+}
+
+.cheapest-price-card h3{
+  margin-top:18px;
+  color:#111827;
+  font-size:20px;
+  line-height:1.35;
+  font-weight:800;
+}
+
+.cheapest-price-card p{
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  line-height:1.5;
+}
+
+.cheapest-price-card-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:18px;
+}
+
+.cheapest-price-card-meta strong{
+  color:#16a34a;
+  font-size:21px;
+}
+
+.cheapest-price-card-meta span{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  color:#f59e0b;
+  font-weight:800;
+}
+
+@media(max-width:1100px){
+
+  .cheapest-price-filter-form{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .cheapest-price-offers,
+  .cheapest-price-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media(max-width:760px){
+
+  .cheapest-price-page{
+    padding:90px 5% 70px;
+  }
+
+  .cheapest-price-hero,
+  .cheapest-price-result,
+  .cheapest-price-discovery{
+    padding:24px;
+  }
+
+  .cheapest-price-id-form,
+  .cheapest-price-metrics,
+  .cheapest-price-offers,
+  .cheapest-price-filter-form,
+  .cheapest-price-grid{
+    grid-template-columns:1fr;
+  }
+
+  .cheapest-price-summary{
+    flex-direction:column;
+  }
+
+}

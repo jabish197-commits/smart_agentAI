@@ -1,0 +1,258 @@
+/* =========================================
+   ShopTalk AI - Product Ranking
+=========================================*/
+
+.product-ranking-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.product-ranking-hero{
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.product-ranking-hero span{
+  display:inline-flex;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.product-ranking-hero h1{
+  max-width:860px;
+  margin:20px 0 28px;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+  font-weight:800;
+}
+
+.product-ranking-form{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+
+.product-ranking-form input{
+  min-height:56px;
+  width:100%;
+  border:0;
+  outline:0;
+  border-radius:8px;
+  padding:0 16px;
+  color:#111827;
+  font-size:15px;
+  background:#fff;
+}
+
+.product-ranking-form button{
+  min-height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:0;
+  border-radius:8px;
+  background:#16a34a;
+  color:#fff;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.product-ranking-form button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+
+.product-ranking-state,
+.product-ranking-summary,
+.product-ranking-results{
+  margin-top:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.product-ranking-state{
+  padding:22px;
+  color:#334155;
+  font-weight:700;
+}
+
+.product-ranking-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.product-ranking-summary{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+  padding:26px;
+}
+
+.product-ranking-summary > svg{
+  width:62px;
+  height:62px;
+  flex:0 0 62px;
+  padding:17px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+}
+
+.product-ranking-summary h2,
+.product-ranking-head h2{
+  color:#0f172a;
+  font-size:28px;
+  font-weight:800;
+}
+
+.product-ranking-summary p{
+  margin-top:10px;
+  color:#475569;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.product-ranking-results{
+  padding:26px;
+}
+
+.product-ranking-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:20px;
+}
+
+.product-ranking-head span{
+  color:#64748b;
+  font-size:14px;
+  font-weight:800;
+}
+
+.product-ranking-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.product-ranking-card{
+  position:relative;
+  min-height:230px;
+  padding:24px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#fff;
+}
+
+.product-ranking-badge{
+  width:44px;
+  height:44px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:#0f172a;
+  color:#fff;
+  font-weight:800;
+}
+
+.product-ranking-card h3{
+  margin-top:18px;
+  color:#111827;
+  font-size:20px;
+  line-height:1.35;
+  font-weight:800;
+}
+
+.product-ranking-card p{
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  line-height:1.5;
+}
+
+.product-ranking-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:18px;
+}
+
+.product-ranking-meta strong{
+  color:#16a34a;
+  font-size:21px;
+}
+
+.product-ranking-meta span{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  color:#f59e0b;
+  font-weight:800;
+}
+
+.product-ranking-score{
+  margin-top:16px;
+  padding:10px 12px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+  font-size:14px;
+  font-weight:800;
+}
+
+@media(max-width:1100px){
+
+  .product-ranking-form,
+  .product-ranking-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media(max-width:760px){
+
+  .product-ranking-page{
+    padding:90px 5% 70px;
+  }
+
+  .product-ranking-hero,
+  .product-ranking-summary,
+  .product-ranking-results{
+    padding:24px;
+  }
+
+  .product-ranking-form,
+  .product-ranking-grid{
+    grid-template-columns:1fr;
+  }
+
+  .product-ranking-summary{
+    flex-direction:column;
+  }
+
+  .product-ranking-head{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+}

@@ -1,0 +1,8002 @@
+[
+  {
+    "name": "Samsung Mobiles 1",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles1_1.jpg",
+      "https://example.com/mobiles1_2.jpg"
+    ],
+    "price": 85807,
+    "originalPrice": 89082,
+    "discount": 4,
+    "rating": 4.3,
+    "totalReviews": 2612,
+    "stock": 95,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 85807,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 84915,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 2",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles2_1.jpg",
+      "https://example.com/mobiles2_2.jpg"
+    ],
+    "price": 17974,
+    "originalPrice": 19508,
+    "discount": 8,
+    "rating": 4.8,
+    "totalReviews": 461,
+    "stock": 86,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 17974,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 17393,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 3",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles3_1.jpg",
+      "https://example.com/mobiles3_2.jpg"
+    ],
+    "price": 89654,
+    "originalPrice": 94504,
+    "discount": 5,
+    "rating": 4.8,
+    "totalReviews": 3071,
+    "stock": 11,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 89654,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 89322,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 4",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles4_1.jpg",
+      "https://example.com/mobiles4_2.jpg"
+    ],
+    "price": 102219,
+    "originalPrice": 105850,
+    "discount": 3,
+    "rating": 4.5,
+    "totalReviews": 425,
+    "stock": 28,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 102219,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 101504,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 5",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles5_1.jpg",
+      "https://example.com/mobiles5_2.jpg"
+    ],
+    "price": 19670,
+    "originalPrice": 21045,
+    "discount": 7,
+    "rating": 4.8,
+    "totalReviews": 4310,
+    "stock": 8,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 19670,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 19141,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "OnePlus Mobiles 6",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles6_1.jpg",
+      "https://example.com/mobiles6_2.jpg"
+    ],
+    "price": 90783,
+    "originalPrice": 92115,
+    "discount": 1,
+    "rating": 4.2,
+    "totalReviews": 4042,
+    "stock": 43,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 90783,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 89991,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Xiaomi Mobiles 7",
+    "brand": "Xiaomi",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles7_1.jpg",
+      "https://example.com/mobiles7_2.jpg"
+    ],
+    "price": 28776,
+    "originalPrice": 30472,
+    "discount": 6,
+    "rating": 4.3,
+    "totalReviews": 2884,
+    "stock": 37,
+    "seller": "Xiaomi Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 28776,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 28002,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung Mobiles 8",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles8_1.jpg",
+      "https://example.com/mobiles8_2.jpg"
+    ],
+    "price": 41902,
+    "originalPrice": 48425,
+    "discount": 13,
+    "rating": 4.2,
+    "totalReviews": 2007,
+    "stock": 94,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 41902,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 41454,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Xiaomi Mobiles 9",
+    "brand": "Xiaomi",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles9_1.jpg",
+      "https://example.com/mobiles9_2.jpg"
+    ],
+    "price": 101959,
+    "originalPrice": 103120,
+    "discount": 1,
+    "rating": 4.7,
+    "totalReviews": 1277,
+    "stock": 63,
+    "seller": "Xiaomi Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 101959,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 101039,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 10",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles10_1.jpg",
+      "https://example.com/mobiles10_2.jpg"
+    ],
+    "price": 106832,
+    "originalPrice": 107861,
+    "discount": 1,
+    "rating": 4.5,
+    "totalReviews": 202,
+    "stock": 36,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 106832,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 106073,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 11",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles11_1.jpg",
+      "https://example.com/mobiles11_2.jpg"
+    ],
+    "price": 86789,
+    "originalPrice": 87798,
+    "discount": 1,
+    "rating": 4.3,
+    "totalReviews": 1651,
+    "stock": 55,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 86789,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 86077,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 12",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles12_1.jpg",
+      "https://example.com/mobiles12_2.jpg"
+    ],
+    "price": 75110,
+    "originalPrice": 82254,
+    "discount": 9,
+    "rating": 4.5,
+    "totalReviews": 4435,
+    "stock": 96,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 75110,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 74382,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 13",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles13_1.jpg",
+      "https://example.com/mobiles13_2.jpg"
+    ],
+    "price": 33948,
+    "originalPrice": 38218,
+    "discount": 11,
+    "rating": 4.9,
+    "totalReviews": 1004,
+    "stock": 98,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 33948,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 33258,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 14",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles14_1.jpg",
+      "https://example.com/mobiles14_2.jpg"
+    ],
+    "price": 35457,
+    "originalPrice": 37603,
+    "discount": 6,
+    "rating": 4.3,
+    "totalReviews": 664,
+    "stock": 56,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 35457,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 35118,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "OnePlus Mobiles 15",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles15_1.jpg",
+      "https://example.com/mobiles15_2.jpg"
+    ],
+    "price": 38897,
+    "originalPrice": 40883,
+    "discount": 5,
+    "rating": 4.9,
+    "totalReviews": 4914,
+    "stock": 82,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 38897,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 38590,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 16",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles16_1.jpg",
+      "https://example.com/mobiles16_2.jpg"
+    ],
+    "price": 54064,
+    "originalPrice": 56749,
+    "discount": 5,
+    "rating": 4.3,
+    "totalReviews": 1864,
+    "stock": 7,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 54064,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 53413,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 17",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles17_1.jpg",
+      "https://example.com/mobiles17_2.jpg"
+    ],
+    "price": 14939,
+    "originalPrice": 16355,
+    "discount": 9,
+    "rating": 4.4,
+    "totalReviews": 872,
+    "stock": 81,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 14939,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 14790,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 18",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles18_1.jpg",
+      "https://example.com/mobiles18_2.jpg"
+    ],
+    "price": 37423,
+    "originalPrice": 46256,
+    "discount": 19,
+    "rating": 4.3,
+    "totalReviews": 2750,
+    "stock": 35,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 37423,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 36969,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 19",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles19_1.jpg",
+      "https://example.com/mobiles19_2.jpg"
+    ],
+    "price": 62807,
+    "originalPrice": 67983,
+    "discount": 8,
+    "rating": 4.3,
+    "totalReviews": 2274,
+    "stock": 98,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 62807,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 62696,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 20",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles20_1.jpg",
+      "https://example.com/mobiles20_2.jpg"
+    ],
+    "price": 41607,
+    "originalPrice": 46498,
+    "discount": 11,
+    "rating": 5.0,
+    "totalReviews": 1920,
+    "stock": 15,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 41607,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 41228,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Vivo Mobiles 21",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles21_1.jpg",
+      "https://example.com/mobiles21_2.jpg"
+    ],
+    "price": 38712,
+    "originalPrice": 41056,
+    "discount": 6,
+    "rating": 4.4,
+    "totalReviews": 417,
+    "stock": 88,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 38712,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 38473,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 22",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles22_1.jpg",
+      "https://example.com/mobiles22_2.jpg"
+    ],
+    "price": 21114,
+    "originalPrice": 24723,
+    "discount": 15,
+    "rating": 4.3,
+    "totalReviews": 4837,
+    "stock": 72,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 21114,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 20731,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 23",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles23_1.jpg",
+      "https://example.com/mobiles23_2.jpg"
+    ],
+    "price": 12467,
+    "originalPrice": 19391,
+    "discount": 36,
+    "rating": 4.2,
+    "totalReviews": 324,
+    "stock": 12,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 12467,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 11690,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Xiaomi Mobiles 24",
+    "brand": "Xiaomi",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles24_1.jpg",
+      "https://example.com/mobiles24_2.jpg"
+    ],
+    "price": 57000,
+    "originalPrice": 60677,
+    "discount": 6,
+    "rating": 4.9,
+    "totalReviews": 3707,
+    "stock": 55,
+    "seller": "Xiaomi Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 57000,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 56238,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 25",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles25_1.jpg",
+      "https://example.com/mobiles25_2.jpg"
+    ],
+    "price": 83559,
+    "originalPrice": 86867,
+    "discount": 4,
+    "rating": 4.2,
+    "totalReviews": 4028,
+    "stock": 67,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 83559,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 82583,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 26",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles26_1.jpg",
+      "https://example.com/mobiles26_2.jpg"
+    ],
+    "price": 92281,
+    "originalPrice": 93521,
+    "discount": 1,
+    "rating": 4.9,
+    "totalReviews": 1261,
+    "stock": 34,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 92281,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 91421,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 27",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles27_1.jpg",
+      "https://example.com/mobiles27_2.jpg"
+    ],
+    "price": 6492,
+    "originalPrice": 9694,
+    "discount": 33,
+    "rating": 4.4,
+    "totalReviews": 3675,
+    "stock": 37,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 6492,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 6248,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 28",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles28_1.jpg",
+      "https://example.com/mobiles28_2.jpg"
+    ],
+    "price": 82466,
+    "originalPrice": 89740,
+    "discount": 8,
+    "rating": 4.5,
+    "totalReviews": 3427,
+    "stock": 49,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 82466,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 81716,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 29",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles29_1.jpg",
+      "https://example.com/mobiles29_2.jpg"
+    ],
+    "price": 106772,
+    "originalPrice": 107856,
+    "discount": 1,
+    "rating": 4.6,
+    "totalReviews": 1101,
+    "stock": 24,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 106772,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 105850,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 30",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles30_1.jpg",
+      "https://example.com/mobiles30_2.jpg"
+    ],
+    "price": 52555,
+    "originalPrice": 61331,
+    "discount": 14,
+    "rating": 4.1,
+    "totalReviews": 3845,
+    "stock": 75,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 52555,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 52379,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 31",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles31_1.jpg",
+      "https://example.com/mobiles31_2.jpg"
+    ],
+    "price": 93529,
+    "originalPrice": 99516,
+    "discount": 6,
+    "rating": 4.6,
+    "totalReviews": 4511,
+    "stock": 40,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 93529,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 92859,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 32",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles32_1.jpg",
+      "https://example.com/mobiles32_2.jpg"
+    ],
+    "price": 94531,
+    "originalPrice": 103144,
+    "discount": 8,
+    "rating": 4.6,
+    "totalReviews": 3701,
+    "stock": 63,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 94531,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 93616,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung Mobiles 33",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles33_1.jpg",
+      "https://example.com/mobiles33_2.jpg"
+    ],
+    "price": 26138,
+    "originalPrice": 29597,
+    "discount": 12,
+    "rating": 4.2,
+    "totalReviews": 3795,
+    "stock": 14,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 26138,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 25294,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Vivo Mobiles 34",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles34_1.jpg",
+      "https://example.com/mobiles34_2.jpg"
+    ],
+    "price": 98066,
+    "originalPrice": 102148,
+    "discount": 4,
+    "rating": 4.9,
+    "totalReviews": 3878,
+    "stock": 74,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 98066,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 97103,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 35",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles35_1.jpg",
+      "https://example.com/mobiles35_2.jpg"
+    ],
+    "price": 88748,
+    "originalPrice": 90407,
+    "discount": 2,
+    "rating": 4.9,
+    "totalReviews": 2476,
+    "stock": 96,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 88748,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 88411,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 36",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles36_1.jpg",
+      "https://example.com/mobiles36_2.jpg"
+    ],
+    "price": 114287,
+    "originalPrice": 120561,
+    "discount": 5,
+    "rating": 4.2,
+    "totalReviews": 2569,
+    "stock": 73,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 114287,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 113562,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Apple Mobiles 37",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles37_1.jpg",
+      "https://example.com/mobiles37_2.jpg"
+    ],
+    "price": 48807,
+    "originalPrice": 54668,
+    "discount": 11,
+    "rating": 4.3,
+    "totalReviews": 501,
+    "stock": 65,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 48807,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 48286,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 38",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles38_1.jpg",
+      "https://example.com/mobiles38_2.jpg"
+    ],
+    "price": 113156,
+    "originalPrice": 115823,
+    "discount": 2,
+    "rating": 4.5,
+    "totalReviews": 2745,
+    "stock": 38,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 113156,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 112670,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 39",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles39_1.jpg",
+      "https://example.com/mobiles39_2.jpg"
+    ],
+    "price": 111349,
+    "originalPrice": 118672,
+    "discount": 6,
+    "rating": 4.5,
+    "totalReviews": 1980,
+    "stock": 14,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 111349,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 110476,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung Mobiles 40",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles40_1.jpg",
+      "https://example.com/mobiles40_2.jpg"
+    ],
+    "price": 94612,
+    "originalPrice": 95915,
+    "discount": 1,
+    "rating": 4.4,
+    "totalReviews": 482,
+    "stock": 31,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 94612,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 93990,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 41",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles41_1.jpg",
+      "https://example.com/mobiles41_2.jpg"
+    ],
+    "price": 36309,
+    "originalPrice": 38788,
+    "discount": 6,
+    "rating": 4.4,
+    "totalReviews": 2802,
+    "stock": 72,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 36309,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 35440,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Vivo Mobiles 42",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles42_1.jpg",
+      "https://example.com/mobiles42_2.jpg"
+    ],
+    "price": 5894,
+    "originalPrice": 7373,
+    "discount": 20,
+    "rating": 4.7,
+    "totalReviews": 2871,
+    "stock": 57,
+    "seller": "Vivo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 5894,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 5328,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Xiaomi Mobiles 43",
+    "brand": "Xiaomi",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles43_1.jpg",
+      "https://example.com/mobiles43_2.jpg"
+    ],
+    "price": 55040,
+    "originalPrice": 64777,
+    "discount": 15,
+    "rating": 4.6,
+    "totalReviews": 1077,
+    "stock": 92,
+    "seller": "Xiaomi Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 55040,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 54162,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 44",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles44_1.jpg",
+      "https://example.com/mobiles44_2.jpg"
+    ],
+    "price": 77311,
+    "originalPrice": 86383,
+    "discount": 11,
+    "rating": 5.0,
+    "totalReviews": 2283,
+    "stock": 8,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 77311,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 76438,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 45",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles45_1.jpg",
+      "https://example.com/mobiles45_2.jpg"
+    ],
+    "price": 78172,
+    "originalPrice": 83446,
+    "discount": 6,
+    "rating": 4.9,
+    "totalReviews": 3444,
+    "stock": 70,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 78172,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 77972,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 46",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles46_1.jpg",
+      "https://example.com/mobiles46_2.jpg"
+    ],
+    "price": 98941,
+    "originalPrice": 102902,
+    "discount": 4,
+    "rating": 4.4,
+    "totalReviews": 1579,
+    "stock": 82,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 98941,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 98043,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Mobiles 47",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles47_1.jpg",
+      "https://example.com/mobiles47_2.jpg"
+    ],
+    "price": 15121,
+    "originalPrice": 21680,
+    "discount": 30,
+    "rating": 4.3,
+    "totalReviews": 4396,
+    "stock": 9,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 15121,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 14389,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 48",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles48_1.jpg",
+      "https://example.com/mobiles48_2.jpg"
+    ],
+    "price": 63001,
+    "originalPrice": 69916,
+    "discount": 10,
+    "rating": 4.1,
+    "totalReviews": 135,
+    "stock": 84,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 63001,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 62431,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Mobiles 49",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles49_1.jpg",
+      "https://example.com/mobiles49_2.jpg"
+    ],
+    "price": 91823,
+    "originalPrice": 98541,
+    "discount": 7,
+    "rating": 4.6,
+    "totalReviews": 1648,
+    "stock": 16,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 91823,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 91682,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "OnePlus Mobiles 50",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "High quality Mobiles.",
+    "images": [
+      "https://example.com/mobiles50_1.jpg",
+      "https://example.com/mobiles50_2.jpg"
+    ],
+    "price": 62296,
+    "originalPrice": 66238,
+    "discount": 6,
+    "rating": 4.3,
+    "totalReviews": 1307,
+    "stock": 70,
+    "seller": "OnePlus Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 62296,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 61336,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "ASUS Laptops 1",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops1_1.jpg",
+      "https://example.com/laptops1_2.jpg"
+    ],
+    "price": 76139,
+    "originalPrice": 85823,
+    "discount": 11,
+    "rating": 4.6,
+    "totalReviews": 4238,
+    "stock": 42,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 76139,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 75649,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 2",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops2_1.jpg",
+      "https://example.com/laptops2_2.jpg"
+    ],
+    "price": 36487,
+    "originalPrice": 45624,
+    "discount": 20,
+    "rating": 4.5,
+    "totalReviews": 1934,
+    "stock": 12,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 36487,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 35599,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 3",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops3_1.jpg",
+      "https://example.com/laptops3_2.jpg"
+    ],
+    "price": 48720,
+    "originalPrice": 54067,
+    "discount": 10,
+    "rating": 4.9,
+    "totalReviews": 3592,
+    "stock": 50,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 48720,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 48565,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 4",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops4_1.jpg",
+      "https://example.com/laptops4_2.jpg"
+    ],
+    "price": 66197,
+    "originalPrice": 75986,
+    "discount": 13,
+    "rating": 4.5,
+    "totalReviews": 1962,
+    "stock": 9,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 66197,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 65861,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 5",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops5_1.jpg",
+      "https://example.com/laptops5_2.jpg"
+    ],
+    "price": 26528,
+    "originalPrice": 30887,
+    "discount": 14,
+    "rating": 4.5,
+    "totalReviews": 4562,
+    "stock": 7,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 26528,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 26149,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 6",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops6_1.jpg",
+      "https://example.com/laptops6_2.jpg"
+    ],
+    "price": 91393,
+    "originalPrice": 93209,
+    "discount": 2,
+    "rating": 4.8,
+    "totalReviews": 1031,
+    "stock": 45,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 91393,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 91000,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 7",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops7_1.jpg",
+      "https://example.com/laptops7_2.jpg"
+    ],
+    "price": 62376,
+    "originalPrice": 64208,
+    "discount": 3,
+    "rating": 4.3,
+    "totalReviews": 745,
+    "stock": 29,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 62376,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 62252,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "ASUS Laptops 8",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops8_1.jpg",
+      "https://example.com/laptops8_2.jpg"
+    ],
+    "price": 102804,
+    "originalPrice": 104299,
+    "discount": 1,
+    "rating": 4.3,
+    "totalReviews": 4235,
+    "stock": 97,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 102804,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 102696,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 9",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops9_1.jpg",
+      "https://example.com/laptops9_2.jpg"
+    ],
+    "price": 44768,
+    "originalPrice": 48421,
+    "discount": 8,
+    "rating": 4.5,
+    "totalReviews": 4497,
+    "stock": 15,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 44768,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 43910,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 10",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops10_1.jpg",
+      "https://example.com/laptops10_2.jpg"
+    ],
+    "price": 112450,
+    "originalPrice": 119063,
+    "discount": 6,
+    "rating": 4.7,
+    "totalReviews": 1391,
+    "stock": 68,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 112450,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 111785,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 11",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops11_1.jpg",
+      "https://example.com/laptops11_2.jpg"
+    ],
+    "price": 29034,
+    "originalPrice": 34006,
+    "discount": 15,
+    "rating": 4.3,
+    "totalReviews": 2343,
+    "stock": 91,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 29034,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 28738,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 12",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops12_1.jpg",
+      "https://example.com/laptops12_2.jpg"
+    ],
+    "price": 102960,
+    "originalPrice": 106967,
+    "discount": 4,
+    "rating": 4.4,
+    "totalReviews": 4787,
+    "stock": 29,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 102960,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 102538,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 13",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops13_1.jpg",
+      "https://example.com/laptops13_2.jpg"
+    ],
+    "price": 64274,
+    "originalPrice": 67296,
+    "discount": 4,
+    "rating": 4.6,
+    "totalReviews": 2360,
+    "stock": 26,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 64274,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 63569,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 14",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops14_1.jpg",
+      "https://example.com/laptops14_2.jpg"
+    ],
+    "price": 10538,
+    "originalPrice": 20318,
+    "discount": 48,
+    "rating": 5.0,
+    "totalReviews": 2041,
+    "stock": 18,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 10538,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 10344,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 15",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops15_1.jpg",
+      "https://example.com/laptops15_2.jpg"
+    ],
+    "price": 20529,
+    "originalPrice": 27920,
+    "discount": 26,
+    "rating": 4.3,
+    "totalReviews": 2294,
+    "stock": 56,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 20529,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 19725,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "HP Laptops 16",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops16_1.jpg",
+      "https://example.com/laptops16_2.jpg"
+    ],
+    "price": 39626,
+    "originalPrice": 48534,
+    "discount": 18,
+    "rating": 4.7,
+    "totalReviews": 1209,
+    "stock": 10,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 39626,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 39428,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 17",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops17_1.jpg",
+      "https://example.com/laptops17_2.jpg"
+    ],
+    "price": 8451,
+    "originalPrice": 12633,
+    "discount": 33,
+    "rating": 4.7,
+    "totalReviews": 1419,
+    "stock": 31,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 8451,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 7690,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 18",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops18_1.jpg",
+      "https://example.com/laptops18_2.jpg"
+    ],
+    "price": 47024,
+    "originalPrice": 50355,
+    "discount": 7,
+    "rating": 4.5,
+    "totalReviews": 758,
+    "stock": 8,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 47024,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 46088,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "HP Laptops 19",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops19_1.jpg",
+      "https://example.com/laptops19_2.jpg"
+    ],
+    "price": 24063,
+    "originalPrice": 27086,
+    "discount": 11,
+    "rating": 4.2,
+    "totalReviews": 1897,
+    "stock": 6,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 24063,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 23139,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 20",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops20_1.jpg",
+      "https://example.com/laptops20_2.jpg"
+    ],
+    "price": 21771,
+    "originalPrice": 29505,
+    "discount": 26,
+    "rating": 4.8,
+    "totalReviews": 1390,
+    "stock": 11,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 21771,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 21365,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 21",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops21_1.jpg",
+      "https://example.com/laptops21_2.jpg"
+    ],
+    "price": 89520,
+    "originalPrice": 97703,
+    "discount": 8,
+    "rating": 4.8,
+    "totalReviews": 279,
+    "stock": 81,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 89520,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 89365,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 22",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops22_1.jpg",
+      "https://example.com/laptops22_2.jpg"
+    ],
+    "price": 23339,
+    "originalPrice": 30799,
+    "discount": 24,
+    "rating": 4.1,
+    "totalReviews": 4719,
+    "stock": 95,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 23339,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 23023,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 23",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops23_1.jpg",
+      "https://example.com/laptops23_2.jpg"
+    ],
+    "price": 99695,
+    "originalPrice": 103568,
+    "discount": 4,
+    "rating": 5.0,
+    "totalReviews": 260,
+    "stock": 24,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 99695,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 98738,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 24",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops24_1.jpg",
+      "https://example.com/laptops24_2.jpg"
+    ],
+    "price": 100288,
+    "originalPrice": 107833,
+    "discount": 7,
+    "rating": 4.3,
+    "totalReviews": 2492,
+    "stock": 95,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 100288,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 99316,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 25",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops25_1.jpg",
+      "https://example.com/laptops25_2.jpg"
+    ],
+    "price": 17088,
+    "originalPrice": 24630,
+    "discount": 31,
+    "rating": 4.4,
+    "totalReviews": 1419,
+    "stock": 61,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 17088,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 16719,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 26",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops26_1.jpg",
+      "https://example.com/laptops26_2.jpg"
+    ],
+    "price": 27811,
+    "originalPrice": 34177,
+    "discount": 19,
+    "rating": 4.5,
+    "totalReviews": 4094,
+    "stock": 46,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 27811,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 27399,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 27",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops27_1.jpg",
+      "https://example.com/laptops27_2.jpg"
+    ],
+    "price": 113067,
+    "originalPrice": 114305,
+    "discount": 1,
+    "rating": 4.7,
+    "totalReviews": 1213,
+    "stock": 12,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 113067,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 112426,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 28",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops28_1.jpg",
+      "https://example.com/laptops28_2.jpg"
+    ],
+    "price": 29275,
+    "originalPrice": 35353,
+    "discount": 17,
+    "rating": 4.7,
+    "totalReviews": 1065,
+    "stock": 61,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 29275,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 28960,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "ASUS Laptops 29",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops29_1.jpg",
+      "https://example.com/laptops29_2.jpg"
+    ],
+    "price": 46285,
+    "originalPrice": 53179,
+    "discount": 13,
+    "rating": 4.9,
+    "totalReviews": 50,
+    "stock": 12,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 46285,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 45802,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 30",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops30_1.jpg",
+      "https://example.com/laptops30_2.jpg"
+    ],
+    "price": 10188,
+    "originalPrice": 17773,
+    "discount": 43,
+    "rating": 4.7,
+    "totalReviews": 3479,
+    "stock": 14,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 10188,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 9218,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 31",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops31_1.jpg",
+      "https://example.com/laptops31_2.jpg"
+    ],
+    "price": 6493,
+    "originalPrice": 10109,
+    "discount": 36,
+    "rating": 4.5,
+    "totalReviews": 1985,
+    "stock": 75,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 6493,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 6315,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Dell Laptops 32",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops32_1.jpg",
+      "https://example.com/laptops32_2.jpg"
+    ],
+    "price": 45330,
+    "originalPrice": 53487,
+    "discount": 15,
+    "rating": 4.7,
+    "totalReviews": 110,
+    "stock": 98,
+    "seller": "Dell Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 45330,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 44951,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 33",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops33_1.jpg",
+      "https://example.com/laptops33_2.jpg"
+    ],
+    "price": 74698,
+    "originalPrice": 76116,
+    "discount": 2,
+    "rating": 4.2,
+    "totalReviews": 2659,
+    "stock": 11,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 74698,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 73820,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ASUS Laptops 34",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops34_1.jpg",
+      "https://example.com/laptops34_2.jpg"
+    ],
+    "price": 48365,
+    "originalPrice": 57463,
+    "discount": 16,
+    "rating": 4.1,
+    "totalReviews": 438,
+    "stock": 85,
+    "seller": "ASUS Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 48365,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 47845,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Dell Laptops 35",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops35_1.jpg",
+      "https://example.com/laptops35_2.jpg"
+    ],
+    "price": 30744,
+    "originalPrice": 32370,
+    "discount": 5,
+    "rating": 4.7,
+    "totalReviews": 3792,
+    "stock": 100,
+    "seller": "Dell Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 30744,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 30302,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Dell Laptops 36",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops36_1.jpg",
+      "https://example.com/laptops36_2.jpg"
+    ],
+    "price": 17983,
+    "originalPrice": 21033,
+    "discount": 15,
+    "rating": 4.9,
+    "totalReviews": 775,
+    "stock": 83,
+    "seller": "Dell Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 17983,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 17631,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Acer Laptops 37",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops37_1.jpg",
+      "https://example.com/laptops37_2.jpg"
+    ],
+    "price": 39507,
+    "originalPrice": 43856,
+    "discount": 10,
+    "rating": 4.9,
+    "totalReviews": 216,
+    "stock": 52,
+    "seller": "Acer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 39507,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 38728,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Laptops 38",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops38_1.jpg",
+      "https://example.com/laptops38_2.jpg"
+    ],
+    "price": 23471,
+    "originalPrice": 32845,
+    "discount": 29,
+    "rating": 4.9,
+    "totalReviews": 1019,
+    "stock": 27,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 23471,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 22981,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Dell Laptops 39",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops39_1.jpg",
+      "https://example.com/laptops39_2.jpg"
+    ],
+    "price": 44366,
+    "originalPrice": 49532,
+    "discount": 10,
+    "rating": 4.4,
+    "totalReviews": 1586,
+    "stock": 76,
+    "seller": "Dell Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 44366,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 43897,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HP Laptops 40",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "High quality Laptops.",
+    "images": [
+      "https://example.com/laptops40_1.jpg",
+      "https://example.com/laptops40_2.jpg"
+    ],
+    "price": 20735,
+    "originalPrice": 23037,
+    "discount": 10,
+    "rating": 4.6,
+    "totalReviews": 3461,
+    "stock": 76,
+    "seller": "HP Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 20735,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 20083,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 1",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets1_1.jpg",
+      "https://example.com/tablets1_2.jpg"
+    ],
+    "price": 49562,
+    "originalPrice": 53205,
+    "discount": 7,
+    "rating": 4.5,
+    "totalReviews": 669,
+    "stock": 60,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 49562,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 49189,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Tablets 2",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets2_1.jpg",
+      "https://example.com/tablets2_2.jpg"
+    ],
+    "price": 65609,
+    "originalPrice": 68165,
+    "discount": 4,
+    "rating": 4.4,
+    "totalReviews": 266,
+    "stock": 76,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 65609,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 65228,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Lenovo Tablets 3",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets3_1.jpg",
+      "https://example.com/tablets3_2.jpg"
+    ],
+    "price": 57684,
+    "originalPrice": 60450,
+    "discount": 5,
+    "rating": 4.9,
+    "totalReviews": 538,
+    "stock": 33,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 57684,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 57415,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Tablets 4",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets4_1.jpg",
+      "https://example.com/tablets4_2.jpg"
+    ],
+    "price": 79188,
+    "originalPrice": 88327,
+    "discount": 10,
+    "rating": 4.4,
+    "totalReviews": 3556,
+    "stock": 69,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 79188,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 78507,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 5",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets5_1.jpg",
+      "https://example.com/tablets5_2.jpg"
+    ],
+    "price": 38310,
+    "originalPrice": 46671,
+    "discount": 18,
+    "rating": 4.7,
+    "totalReviews": 2030,
+    "stock": 44,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 38310,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 37479,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Tablets 6",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets6_1.jpg",
+      "https://example.com/tablets6_2.jpg"
+    ],
+    "price": 91791,
+    "originalPrice": 101032,
+    "discount": 9,
+    "rating": 4.4,
+    "totalReviews": 1470,
+    "stock": 38,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 91791,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 91385,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Tablets 7",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets7_1.jpg",
+      "https://example.com/tablets7_2.jpg"
+    ],
+    "price": 13603,
+    "originalPrice": 17088,
+    "discount": 20,
+    "rating": 4.4,
+    "totalReviews": 2178,
+    "stock": 38,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 13603,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 12606,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 8",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets8_1.jpg",
+      "https://example.com/tablets8_2.jpg"
+    ],
+    "price": 25547,
+    "originalPrice": 32420,
+    "discount": 21,
+    "rating": 4.2,
+    "totalReviews": 3030,
+    "stock": 72,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 25547,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 25148,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Tablets 9",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets9_1.jpg",
+      "https://example.com/tablets9_2.jpg"
+    ],
+    "price": 111036,
+    "originalPrice": 116756,
+    "discount": 5,
+    "rating": 4.3,
+    "totalReviews": 544,
+    "stock": 43,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 111036,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 110418,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lenovo Tablets 10",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets10_1.jpg",
+      "https://example.com/tablets10_2.jpg"
+    ],
+    "price": 36120,
+    "originalPrice": 39371,
+    "discount": 8,
+    "rating": 4.4,
+    "totalReviews": 2840,
+    "stock": 53,
+    "seller": "Lenovo Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 36120,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 35414,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 11",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets11_1.jpg",
+      "https://example.com/tablets11_2.jpg"
+    ],
+    "price": 116254,
+    "originalPrice": 124108,
+    "discount": 6,
+    "rating": 4.7,
+    "totalReviews": 3936,
+    "stock": 85,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 116254,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 115339,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 12",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets12_1.jpg",
+      "https://example.com/tablets12_2.jpg"
+    ],
+    "price": 68291,
+    "originalPrice": 74212,
+    "discount": 8,
+    "rating": 4.6,
+    "totalReviews": 1859,
+    "stock": 99,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 68291,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 67842,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung Tablets 13",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets13_1.jpg",
+      "https://example.com/tablets13_2.jpg"
+    ],
+    "price": 79345,
+    "originalPrice": 80768,
+    "discount": 2,
+    "rating": 4.4,
+    "totalReviews": 4430,
+    "stock": 39,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 79345,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 78382,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Tablets 14",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets14_1.jpg",
+      "https://example.com/tablets14_2.jpg"
+    ],
+    "price": 29673,
+    "originalPrice": 32787,
+    "discount": 9,
+    "rating": 4.2,
+    "totalReviews": 497,
+    "stock": 74,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 29673,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 29199,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Apple Tablets 15",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets15_1.jpg",
+      "https://example.com/tablets15_2.jpg"
+    ],
+    "price": 77323,
+    "originalPrice": 78820,
+    "discount": 2,
+    "rating": 4.7,
+    "totalReviews": 1920,
+    "stock": 51,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 77323,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 76737,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Tablets 16",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets16_1.jpg",
+      "https://example.com/tablets16_2.jpg"
+    ],
+    "price": 77309,
+    "originalPrice": 85046,
+    "discount": 9,
+    "rating": 4.2,
+    "totalReviews": 1824,
+    "stock": 48,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 77309,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 76401,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Tablets 17",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets17_1.jpg",
+      "https://example.com/tablets17_2.jpg"
+    ],
+    "price": 83370,
+    "originalPrice": 89438,
+    "discount": 7,
+    "rating": 4.6,
+    "totalReviews": 4129,
+    "stock": 63,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 83370,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 83154,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 18",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets18_1.jpg",
+      "https://example.com/tablets18_2.jpg"
+    ],
+    "price": 18176,
+    "originalPrice": 19292,
+    "discount": 6,
+    "rating": 4.5,
+    "totalReviews": 1846,
+    "stock": 40,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 18176,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 17903,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Tablets 19",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets19_1.jpg",
+      "https://example.com/tablets19_2.jpg"
+    ],
+    "price": 46329,
+    "originalPrice": 55467,
+    "discount": 16,
+    "rating": 4.1,
+    "totalReviews": 4137,
+    "stock": 18,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 46329,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 45355,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Apple Tablets 20",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "High quality Tablets.",
+    "images": [
+      "https://example.com/tablets20_1.jpg",
+      "https://example.com/tablets20_2.jpg"
+    ],
+    "price": 113915,
+    "originalPrice": 116139,
+    "discount": 2,
+    "rating": 4.1,
+    "totalReviews": 2913,
+    "stock": 19,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 113915,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 113090,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Smartwatches 1",
+    "brand": "boAt",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches1_1.jpg",
+      "https://example.com/smartwatches1_2.jpg"
+    ],
+    "price": 65269,
+    "originalPrice": 70241,
+    "discount": 7,
+    "rating": 4.5,
+    "totalReviews": 4274,
+    "stock": 23,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 65269,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 65168,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 2",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches2_1.jpg",
+      "https://example.com/smartwatches2_2.jpg"
+    ],
+    "price": 90239,
+    "originalPrice": 95762,
+    "discount": 6,
+    "rating": 4.5,
+    "totalReviews": 3130,
+    "stock": 47,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 90239,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 89928,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 3",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches3_1.jpg",
+      "https://example.com/smartwatches3_2.jpg"
+    ],
+    "price": 61185,
+    "originalPrice": 65461,
+    "discount": 7,
+    "rating": 4.8,
+    "totalReviews": 1173,
+    "stock": 69,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 61185,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 60754,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Noise Smartwatches 4",
+    "brand": "Noise",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches4_1.jpg",
+      "https://example.com/smartwatches4_2.jpg"
+    ],
+    "price": 94536,
+    "originalPrice": 98283,
+    "discount": 4,
+    "rating": 4.7,
+    "totalReviews": 1585,
+    "stock": 54,
+    "seller": "Noise Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 94536,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 94298,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 5",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches5_1.jpg",
+      "https://example.com/smartwatches5_2.jpg"
+    ],
+    "price": 63874,
+    "originalPrice": 67639,
+    "discount": 6,
+    "rating": 4.2,
+    "totalReviews": 1433,
+    "stock": 92,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 63874,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 63328,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 6",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches6_1.jpg",
+      "https://example.com/smartwatches6_2.jpg"
+    ],
+    "price": 103713,
+    "originalPrice": 105308,
+    "discount": 2,
+    "rating": 4.7,
+    "totalReviews": 620,
+    "stock": 54,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 103713,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 103252,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 7",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches7_1.jpg",
+      "https://example.com/smartwatches7_2.jpg"
+    ],
+    "price": 43025,
+    "originalPrice": 44346,
+    "discount": 3,
+    "rating": 4.4,
+    "totalReviews": 3466,
+    "stock": 47,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 43025,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 42168,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 8",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches8_1.jpg",
+      "https://example.com/smartwatches8_2.jpg"
+    ],
+    "price": 48533,
+    "originalPrice": 57337,
+    "discount": 15,
+    "rating": 4.9,
+    "totalReviews": 3608,
+    "stock": 48,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 48533,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 48145,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Apple Smartwatches 9",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches9_1.jpg",
+      "https://example.com/smartwatches9_2.jpg"
+    ],
+    "price": 21814,
+    "originalPrice": 31077,
+    "discount": 30,
+    "rating": 4.8,
+    "totalReviews": 2193,
+    "stock": 34,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 21814,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 21674,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 10",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches10_1.jpg",
+      "https://example.com/smartwatches10_2.jpg"
+    ],
+    "price": 79452,
+    "originalPrice": 88887,
+    "discount": 11,
+    "rating": 4.1,
+    "totalReviews": 1541,
+    "stock": 32,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 79452,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 79040,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Smartwatches 11",
+    "brand": "boAt",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches11_1.jpg",
+      "https://example.com/smartwatches11_2.jpg"
+    ],
+    "price": 18655,
+    "originalPrice": 26933,
+    "discount": 31,
+    "rating": 4.3,
+    "totalReviews": 1911,
+    "stock": 15,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 18655,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 17923,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 12",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches12_1.jpg",
+      "https://example.com/smartwatches12_2.jpg"
+    ],
+    "price": 30995,
+    "originalPrice": 33151,
+    "discount": 7,
+    "rating": 4.2,
+    "totalReviews": 3066,
+    "stock": 34,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 30995,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 30532,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Noise Smartwatches 13",
+    "brand": "Noise",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches13_1.jpg",
+      "https://example.com/smartwatches13_2.jpg"
+    ],
+    "price": 116332,
+    "originalPrice": 120585,
+    "discount": 4,
+    "rating": 4.8,
+    "totalReviews": 1900,
+    "stock": 65,
+    "seller": "Noise Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 116332,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 115441,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Smartwatches 14",
+    "brand": "boAt",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches14_1.jpg",
+      "https://example.com/smartwatches14_2.jpg"
+    ],
+    "price": 43723,
+    "originalPrice": 47892,
+    "discount": 9,
+    "rating": 4.3,
+    "totalReviews": 2956,
+    "stock": 15,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 43723,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 42795,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Noise Smartwatches 15",
+    "brand": "Noise",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches15_1.jpg",
+      "https://example.com/smartwatches15_2.jpg"
+    ],
+    "price": 25668,
+    "originalPrice": 34649,
+    "discount": 26,
+    "rating": 4.5,
+    "totalReviews": 2403,
+    "stock": 39,
+    "seller": "Noise Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 25668,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 24669,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 16",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches16_1.jpg",
+      "https://example.com/smartwatches16_2.jpg"
+    ],
+    "price": 75880,
+    "originalPrice": 78186,
+    "discount": 3,
+    "rating": 4.2,
+    "totalReviews": 4609,
+    "stock": 93,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 75880,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 75483,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 17",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches17_1.jpg",
+      "https://example.com/smartwatches17_2.jpg"
+    ],
+    "price": 52731,
+    "originalPrice": 58172,
+    "discount": 9,
+    "rating": 4.3,
+    "totalReviews": 1072,
+    "stock": 70,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 52731,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 52548,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Noise Smartwatches 18",
+    "brand": "Noise",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches18_1.jpg",
+      "https://example.com/smartwatches18_2.jpg"
+    ],
+    "price": 26172,
+    "originalPrice": 31889,
+    "discount": 18,
+    "rating": 4.6,
+    "totalReviews": 1269,
+    "stock": 79,
+    "seller": "Noise Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 26172,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 25542,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Smartwatches 19",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches19_1.jpg",
+      "https://example.com/smartwatches19_2.jpg"
+    ],
+    "price": 59526,
+    "originalPrice": 65923,
+    "discount": 10,
+    "rating": 4.7,
+    "totalReviews": 992,
+    "stock": 81,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 59526,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 59028,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung Smartwatches 20",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "High quality Smartwatches.",
+    "images": [
+      "https://example.com/smartwatches20_1.jpg",
+      "https://example.com/smartwatches20_2.jpg"
+    ],
+    "price": 34936,
+    "originalPrice": 39022,
+    "discount": 10,
+    "rating": 4.3,
+    "totalReviews": 1865,
+    "stock": 89,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 34936,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 34280,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Headphones 1",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones1_1.jpg",
+      "https://example.com/headphones1_2.jpg"
+    ],
+    "price": 36948,
+    "originalPrice": 39386,
+    "discount": 6,
+    "rating": 4.7,
+    "totalReviews": 1312,
+    "stock": 74,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 36948,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 36829,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Headphones 2",
+    "brand": "boAt",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones2_1.jpg",
+      "https://example.com/headphones2_2.jpg"
+    ],
+    "price": 67318,
+    "originalPrice": 75220,
+    "discount": 11,
+    "rating": 4.6,
+    "totalReviews": 4487,
+    "stock": 6,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 67318,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 67055,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "JBL Headphones 3",
+    "brand": "JBL",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones3_1.jpg",
+      "https://example.com/headphones3_2.jpg"
+    ],
+    "price": 118698,
+    "originalPrice": 121184,
+    "discount": 2,
+    "rating": 4.4,
+    "totalReviews": 2177,
+    "stock": 13,
+    "seller": "JBL Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 118698,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 118359,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Headphones 4",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones4_1.jpg",
+      "https://example.com/headphones4_2.jpg"
+    ],
+    "price": 56115,
+    "originalPrice": 59440,
+    "discount": 6,
+    "rating": 4.5,
+    "totalReviews": 2031,
+    "stock": 67,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 56115,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 55194,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Headphones 5",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones5_1.jpg",
+      "https://example.com/headphones5_2.jpg"
+    ],
+    "price": 113418,
+    "originalPrice": 122705,
+    "discount": 8,
+    "rating": 4.4,
+    "totalReviews": 4143,
+    "stock": 44,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 113418,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 113304,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Headphones 6",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones6_1.jpg",
+      "https://example.com/headphones6_2.jpg"
+    ],
+    "price": 96426,
+    "originalPrice": 101028,
+    "discount": 5,
+    "rating": 5.0,
+    "totalReviews": 4569,
+    "stock": 38,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 96426,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 96036,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "JBL Headphones 7",
+    "brand": "JBL",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones7_1.jpg",
+      "https://example.com/headphones7_2.jpg"
+    ],
+    "price": 91664,
+    "originalPrice": 97461,
+    "discount": 6,
+    "rating": 4.2,
+    "totalReviews": 3822,
+    "stock": 100,
+    "seller": "JBL Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 91664,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 91161,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Headphones 8",
+    "brand": "boAt",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones8_1.jpg",
+      "https://example.com/headphones8_2.jpg"
+    ],
+    "price": 52074,
+    "originalPrice": 62050,
+    "discount": 16,
+    "rating": 4.5,
+    "totalReviews": 2059,
+    "stock": 5,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 52074,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 51197,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Headphones 9",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones9_1.jpg",
+      "https://example.com/headphones9_2.jpg"
+    ],
+    "price": 52639,
+    "originalPrice": 56661,
+    "discount": 7,
+    "rating": 5.0,
+    "totalReviews": 385,
+    "stock": 10,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 52639,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 52184,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Headphones 10",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones10_1.jpg",
+      "https://example.com/headphones10_2.jpg"
+    ],
+    "price": 44680,
+    "originalPrice": 52760,
+    "discount": 15,
+    "rating": 4.3,
+    "totalReviews": 2860,
+    "stock": 96,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 44680,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 44224,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Apple Headphones 11",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones11_1.jpg",
+      "https://example.com/headphones11_2.jpg"
+    ],
+    "price": 44008,
+    "originalPrice": 52386,
+    "discount": 16,
+    "rating": 4.3,
+    "totalReviews": 3722,
+    "stock": 48,
+    "seller": "Apple Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 44008,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 43249,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "boAt Headphones 12",
+    "brand": "boAt",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones12_1.jpg",
+      "https://example.com/headphones12_2.jpg"
+    ],
+    "price": 119246,
+    "originalPrice": 127080,
+    "discount": 6,
+    "rating": 4.5,
+    "totalReviews": 3131,
+    "stock": 97,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 119246,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 118676,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Sony Headphones 13",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones13_1.jpg",
+      "https://example.com/headphones13_2.jpg"
+    ],
+    "price": 28671,
+    "originalPrice": 31030,
+    "discount": 8,
+    "rating": 4.9,
+    "totalReviews": 2550,
+    "stock": 78,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 28671,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 27971,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "JBL Headphones 14",
+    "brand": "JBL",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones14_1.jpg",
+      "https://example.com/headphones14_2.jpg"
+    ],
+    "price": 27369,
+    "originalPrice": 36227,
+    "discount": 24,
+    "rating": 4.1,
+    "totalReviews": 4214,
+    "stock": 35,
+    "seller": "JBL Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 27369,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 27026,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Headphones 15",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones15_1.jpg",
+      "https://example.com/headphones15_2.jpg"
+    ],
+    "price": 105772,
+    "originalPrice": 110782,
+    "discount": 5,
+    "rating": 4.8,
+    "totalReviews": 2235,
+    "stock": 96,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 105772,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 105363,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "JBL Headphones 16",
+    "brand": "JBL",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones16_1.jpg",
+      "https://example.com/headphones16_2.jpg"
+    ],
+    "price": 51333,
+    "originalPrice": 54283,
+    "discount": 5,
+    "rating": 5.0,
+    "totalReviews": 2676,
+    "stock": 99,
+    "seller": "JBL Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 51333,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 50623,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "JBL Headphones 17",
+    "brand": "JBL",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones17_1.jpg",
+      "https://example.com/headphones17_2.jpg"
+    ],
+    "price": 109478,
+    "originalPrice": 110852,
+    "discount": 1,
+    "rating": 4.2,
+    "totalReviews": 875,
+    "stock": 57,
+    "seller": "JBL Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 109478,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 109021,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Headphones 18",
+    "brand": "boAt",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones18_1.jpg",
+      "https://example.com/headphones18_2.jpg"
+    ],
+    "price": 70537,
+    "originalPrice": 77123,
+    "discount": 9,
+    "rating": 4.1,
+    "totalReviews": 3707,
+    "stock": 51,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 70537,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 70322,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Headphones 19",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones19_1.jpg",
+      "https://example.com/headphones19_2.jpg"
+    ],
+    "price": 116949,
+    "originalPrice": 120679,
+    "discount": 3,
+    "rating": 4.6,
+    "totalReviews": 4904,
+    "stock": 99,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 116949,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 116516,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "boAt Headphones 20",
+    "brand": "boAt",
+    "category": "Headphones",
+    "description": "High quality Headphones.",
+    "images": [
+      "https://example.com/headphones20_1.jpg",
+      "https://example.com/headphones20_2.jpg"
+    ],
+    "price": 104771,
+    "originalPrice": 109401,
+    "discount": 4,
+    "rating": 4.5,
+    "totalReviews": 4992,
+    "stock": 31,
+    "seller": "boAt Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 104771,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 104148,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Canon Cameras 1",
+    "brand": "Canon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras1_1.jpg",
+      "https://example.com/cameras1_2.jpg"
+    ],
+    "price": 109493,
+    "originalPrice": 112291,
+    "discount": 2,
+    "rating": 5.0,
+    "totalReviews": 599,
+    "stock": 5,
+    "seller": "Canon Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 109493,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 108821,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Sony Cameras 2",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras2_1.jpg",
+      "https://example.com/cameras2_2.jpg"
+    ],
+    "price": 93109,
+    "originalPrice": 95599,
+    "discount": 3,
+    "rating": 4.7,
+    "totalReviews": 1968,
+    "stock": 59,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 93109,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 92636,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Nikon Cameras 3",
+    "brand": "Nikon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras3_1.jpg",
+      "https://example.com/cameras3_2.jpg"
+    ],
+    "price": 27053,
+    "originalPrice": 32539,
+    "discount": 17,
+    "rating": 4.4,
+    "totalReviews": 3430,
+    "stock": 10,
+    "seller": "Nikon Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 27053,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 26335,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Cameras 4",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras4_1.jpg",
+      "https://example.com/cameras4_2.jpg"
+    ],
+    "price": 112983,
+    "originalPrice": 120028,
+    "discount": 6,
+    "rating": 4.3,
+    "totalReviews": 4872,
+    "stock": 75,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 112983,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 112505,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Cameras 5",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras5_1.jpg",
+      "https://example.com/cameras5_2.jpg"
+    ],
+    "price": 50816,
+    "originalPrice": 57763,
+    "discount": 12,
+    "rating": 4.3,
+    "totalReviews": 580,
+    "stock": 81,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 50816,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 50498,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Canon Cameras 6",
+    "brand": "Canon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras6_1.jpg",
+      "https://example.com/cameras6_2.jpg"
+    ],
+    "price": 104996,
+    "originalPrice": 113361,
+    "discount": 7,
+    "rating": 4.8,
+    "totalReviews": 3232,
+    "stock": 60,
+    "seller": "Canon Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 104996,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 104461,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Cameras 7",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras7_1.jpg",
+      "https://example.com/cameras7_2.jpg"
+    ],
+    "price": 6147,
+    "originalPrice": 10170,
+    "discount": 40,
+    "rating": 4.2,
+    "totalReviews": 2165,
+    "stock": 71,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 6147,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 5632,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Nikon Cameras 8",
+    "brand": "Nikon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras8_1.jpg",
+      "https://example.com/cameras8_2.jpg"
+    ],
+    "price": 93175,
+    "originalPrice": 95378,
+    "discount": 2,
+    "rating": 4.7,
+    "totalReviews": 4790,
+    "stock": 85,
+    "seller": "Nikon Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 93175,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 92275,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Canon Cameras 9",
+    "brand": "Canon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras9_1.jpg",
+      "https://example.com/cameras9_2.jpg"
+    ],
+    "price": 87954,
+    "originalPrice": 95057,
+    "discount": 7,
+    "rating": 4.4,
+    "totalReviews": 2337,
+    "stock": 68,
+    "seller": "Canon Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 87954,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 87656,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Nikon Cameras 10",
+    "brand": "Nikon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras10_1.jpg",
+      "https://example.com/cameras10_2.jpg"
+    ],
+    "price": 10144,
+    "originalPrice": 14016,
+    "discount": 28,
+    "rating": 4.1,
+    "totalReviews": 727,
+    "stock": 50,
+    "seller": "Nikon Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 10144,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 9458,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Cameras 11",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras11_1.jpg",
+      "https://example.com/cameras11_2.jpg"
+    ],
+    "price": 8819,
+    "originalPrice": 15777,
+    "discount": 44,
+    "rating": 4.7,
+    "totalReviews": 3871,
+    "stock": 31,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 8819,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 8230,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony Cameras 12",
+    "brand": "Sony",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras12_1.jpg",
+      "https://example.com/cameras12_2.jpg"
+    ],
+    "price": 25755,
+    "originalPrice": 31818,
+    "discount": 19,
+    "rating": 5.0,
+    "totalReviews": 4435,
+    "stock": 70,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 25755,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 25222,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Canon Cameras 13",
+    "brand": "Canon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras13_1.jpg",
+      "https://example.com/cameras13_2.jpg"
+    ],
+    "price": 94246,
+    "originalPrice": 97665,
+    "discount": 4,
+    "rating": 4.4,
+    "totalReviews": 2802,
+    "stock": 91,
+    "seller": "Canon Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 94246,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 93518,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Nikon Cameras 14",
+    "brand": "Nikon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras14_1.jpg",
+      "https://example.com/cameras14_2.jpg"
+    ],
+    "price": 63369,
+    "originalPrice": 71714,
+    "discount": 12,
+    "rating": 4.9,
+    "totalReviews": 586,
+    "stock": 36,
+    "seller": "Nikon Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 63369,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 62612,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Canon Cameras 15",
+    "brand": "Canon",
+    "category": "Cameras",
+    "description": "High quality Cameras.",
+    "images": [
+      "https://example.com/cameras15_1.jpg",
+      "https://example.com/cameras15_2.jpg"
+    ],
+    "price": 61080,
+    "originalPrice": 70747,
+    "discount": 14,
+    "rating": 4.2,
+    "totalReviews": 3909,
+    "stock": 98,
+    "seller": "Canon Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 61080,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 60704,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "LG TVs 1",
+    "brand": "LG",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs1_1.jpg",
+      "https://example.com/tvs1_2.jpg"
+    ],
+    "price": 29043,
+    "originalPrice": 33405,
+    "discount": 13,
+    "rating": 4.2,
+    "totalReviews": 4085,
+    "stock": 31,
+    "seller": "LG Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 29043,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 28129,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "LG TVs 2",
+    "brand": "LG",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs2_1.jpg",
+      "https://example.com/tvs2_2.jpg"
+    ],
+    "price": 90787,
+    "originalPrice": 98933,
+    "discount": 8,
+    "rating": 4.3,
+    "totalReviews": 2281,
+    "stock": 93,
+    "seller": "LG Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 90787,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 90545,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung TVs 3",
+    "brand": "Samsung",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs3_1.jpg",
+      "https://example.com/tvs3_2.jpg"
+    ],
+    "price": 106743,
+    "originalPrice": 107831,
+    "discount": 1,
+    "rating": 4.5,
+    "totalReviews": 4866,
+    "stock": 72,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 106743,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 106182,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "LG TVs 4",
+    "brand": "LG",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs4_1.jpg",
+      "https://example.com/tvs4_2.jpg"
+    ],
+    "price": 110865,
+    "originalPrice": 114500,
+    "discount": 3,
+    "rating": 4.6,
+    "totalReviews": 3419,
+    "stock": 51,
+    "seller": "LG Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 110865,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 109925,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "TCL TVs 5",
+    "brand": "TCL",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs5_1.jpg",
+      "https://example.com/tvs5_2.jpg"
+    ],
+    "price": 107114,
+    "originalPrice": 117080,
+    "discount": 9,
+    "rating": 4.4,
+    "totalReviews": 1819,
+    "stock": 36,
+    "seller": "TCL Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 107114,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 106304,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Sony TVs 6",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs6_1.jpg",
+      "https://example.com/tvs6_2.jpg"
+    ],
+    "price": 70444,
+    "originalPrice": 77520,
+    "discount": 9,
+    "rating": 4.3,
+    "totalReviews": 2444,
+    "stock": 57,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 70444,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 70052,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung TVs 7",
+    "brand": "Samsung",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs7_1.jpg",
+      "https://example.com/tvs7_2.jpg"
+    ],
+    "price": 71024,
+    "originalPrice": 78712,
+    "discount": 10,
+    "rating": 4.3,
+    "totalReviews": 4476,
+    "stock": 99,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 71024,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 70669,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung TVs 8",
+    "brand": "Samsung",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs8_1.jpg",
+      "https://example.com/tvs8_2.jpg"
+    ],
+    "price": 22249,
+    "originalPrice": 27994,
+    "discount": 21,
+    "rating": 4.2,
+    "totalReviews": 3843,
+    "stock": 18,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 22249,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 21688,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony TVs 9",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs9_1.jpg",
+      "https://example.com/tvs9_2.jpg"
+    ],
+    "price": 44399,
+    "originalPrice": 51745,
+    "discount": 14,
+    "rating": 4.4,
+    "totalReviews": 1359,
+    "stock": 49,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 44399,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 43745,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Sony TVs 10",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs10_1.jpg",
+      "https://example.com/tvs10_2.jpg"
+    ],
+    "price": 100220,
+    "originalPrice": 103045,
+    "discount": 3,
+    "rating": 4.2,
+    "totalReviews": 4733,
+    "stock": 22,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 100220,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 100049,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony TVs 11",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs11_1.jpg",
+      "https://example.com/tvs11_2.jpg"
+    ],
+    "price": 111254,
+    "originalPrice": 115488,
+    "discount": 4,
+    "rating": 4.2,
+    "totalReviews": 1814,
+    "stock": 44,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 111254,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 111119,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "LG TVs 12",
+    "brand": "LG",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs12_1.jpg",
+      "https://example.com/tvs12_2.jpg"
+    ],
+    "price": 113290,
+    "originalPrice": 119876,
+    "discount": 5,
+    "rating": 4.5,
+    "totalReviews": 3459,
+    "stock": 21,
+    "seller": "LG Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 113290,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 113133,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony TVs 13",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs13_1.jpg",
+      "https://example.com/tvs13_2.jpg"
+    ],
+    "price": 57778,
+    "originalPrice": 60219,
+    "discount": 4,
+    "rating": 4.2,
+    "totalReviews": 3389,
+    "stock": 64,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 57778,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 57202,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Sony TVs 14",
+    "brand": "Sony",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs14_1.jpg",
+      "https://example.com/tvs14_2.jpg"
+    ],
+    "price": 11085,
+    "originalPrice": 18314,
+    "discount": 39,
+    "rating": 4.8,
+    "totalReviews": 3530,
+    "stock": 22,
+    "seller": "Sony Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 11085,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 10444,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Samsung TVs 15",
+    "brand": "Samsung",
+    "category": "TVs",
+    "description": "High quality TVs.",
+    "images": [
+      "https://example.com/tvs15_1.jpg",
+      "https://example.com/tvs15_2.jpg"
+    ],
+    "price": 48381,
+    "originalPrice": 57321,
+    "discount": 16,
+    "rating": 4.3,
+    "totalReviews": 4469,
+    "stock": 86,
+    "seller": "Samsung Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 48381,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 47910,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Corsair Gaming Accessories 1",
+    "brand": "Corsair",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories1_1.jpg",
+      "https://example.com/gamingaccessories1_2.jpg"
+    ],
+    "price": 84640,
+    "originalPrice": 89576,
+    "discount": 6,
+    "rating": 4.8,
+    "totalReviews": 450,
+    "stock": 78,
+    "seller": "Corsair Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 84640,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 83921,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "HyperX Gaming Accessories 2",
+    "brand": "HyperX",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories2_1.jpg",
+      "https://example.com/gamingaccessories2_2.jpg"
+    ],
+    "price": 18495,
+    "originalPrice": 26588,
+    "discount": 30,
+    "rating": 4.6,
+    "totalReviews": 3716,
+    "stock": 93,
+    "seller": "HyperX Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 18495,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 17541,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Logitech Gaming Accessories 3",
+    "brand": "Logitech",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories3_1.jpg",
+      "https://example.com/gamingaccessories3_2.jpg"
+    ],
+    "price": 105796,
+    "originalPrice": 108023,
+    "discount": 2,
+    "rating": 4.5,
+    "totalReviews": 419,
+    "stock": 40,
+    "seller": "Logitech Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 105796,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 105441,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Corsair Gaming Accessories 4",
+    "brand": "Corsair",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories4_1.jpg",
+      "https://example.com/gamingaccessories4_2.jpg"
+    ],
+    "price": 119145,
+    "originalPrice": 122520,
+    "discount": 3,
+    "rating": 4.7,
+    "totalReviews": 3678,
+    "stock": 100,
+    "seller": "Corsair Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 119145,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 118543,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Logitech Gaming Accessories 5",
+    "brand": "Logitech",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories5_1.jpg",
+      "https://example.com/gamingaccessories5_2.jpg"
+    ],
+    "price": 59012,
+    "originalPrice": 65520,
+    "discount": 10,
+    "rating": 5.0,
+    "totalReviews": 3430,
+    "stock": 21,
+    "seller": "Logitech Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 59012,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 58850,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HyperX Gaming Accessories 6",
+    "brand": "HyperX",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories6_1.jpg",
+      "https://example.com/gamingaccessories6_2.jpg"
+    ],
+    "price": 68994,
+    "originalPrice": 72391,
+    "discount": 5,
+    "rating": 4.7,
+    "totalReviews": 2568,
+    "stock": 15,
+    "seller": "HyperX Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 68994,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 68130,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Logitech Gaming Accessories 7",
+    "brand": "Logitech",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories7_1.jpg",
+      "https://example.com/gamingaccessories7_2.jpg"
+    ],
+    "price": 97263,
+    "originalPrice": 103620,
+    "discount": 6,
+    "rating": 4.9,
+    "totalReviews": 1103,
+    "stock": 54,
+    "seller": "Logitech Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 97263,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 96270,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Corsair Gaming Accessories 8",
+    "brand": "Corsair",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories8_1.jpg",
+      "https://example.com/gamingaccessories8_2.jpg"
+    ],
+    "price": 53020,
+    "originalPrice": 54806,
+    "discount": 3,
+    "rating": 4.4,
+    "totalReviews": 2036,
+    "stock": 7,
+    "seller": "Corsair Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 53020,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 52556,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Razer Gaming Accessories 9",
+    "brand": "Razer",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories9_1.jpg",
+      "https://example.com/gamingaccessories9_2.jpg"
+    ],
+    "price": 21485,
+    "originalPrice": 27725,
+    "discount": 23,
+    "rating": 4.4,
+    "totalReviews": 2382,
+    "stock": 75,
+    "seller": "Razer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 21485,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 21211,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Corsair Gaming Accessories 10",
+    "brand": "Corsair",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories10_1.jpg",
+      "https://example.com/gamingaccessories10_2.jpg"
+    ],
+    "price": 118711,
+    "originalPrice": 120658,
+    "discount": 2,
+    "rating": 4.4,
+    "totalReviews": 1064,
+    "stock": 6,
+    "seller": "Corsair Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 118711,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 118235,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Logitech Gaming Accessories 11",
+    "brand": "Logitech",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories11_1.jpg",
+      "https://example.com/gamingaccessories11_2.jpg"
+    ],
+    "price": 99142,
+    "originalPrice": 109082,
+    "discount": 9,
+    "rating": 4.9,
+    "totalReviews": 2015,
+    "stock": 88,
+    "seller": "Logitech Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 99142,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 98662,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Logitech Gaming Accessories 12",
+    "brand": "Logitech",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories12_1.jpg",
+      "https://example.com/gamingaccessories12_2.jpg"
+    ],
+    "price": 16810,
+    "originalPrice": 24765,
+    "discount": 32,
+    "rating": 4.3,
+    "totalReviews": 1673,
+    "stock": 6,
+    "seller": "Logitech Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 16810,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 16708,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Razer Gaming Accessories 13",
+    "brand": "Razer",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories13_1.jpg",
+      "https://example.com/gamingaccessories13_2.jpg"
+    ],
+    "price": 69324,
+    "originalPrice": 75844,
+    "discount": 9,
+    "rating": 4.3,
+    "totalReviews": 1196,
+    "stock": 50,
+    "seller": "Razer Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 69324,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 68611,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Corsair Gaming Accessories 14",
+    "brand": "Corsair",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories14_1.jpg",
+      "https://example.com/gamingaccessories14_2.jpg"
+    ],
+    "price": 101133,
+    "originalPrice": 109179,
+    "discount": 7,
+    "rating": 4.3,
+    "totalReviews": 2721,
+    "stock": 75,
+    "seller": "Corsair Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 101133,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 100734,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Razer Gaming Accessories 15",
+    "brand": "Razer",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories15_1.jpg",
+      "https://example.com/gamingaccessories15_2.jpg"
+    ],
+    "price": 108463,
+    "originalPrice": 111529,
+    "discount": 3,
+    "rating": 4.8,
+    "totalReviews": 1291,
+    "stock": 32,
+    "seller": "Razer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 108463,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 108316,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Razer Gaming Accessories 16",
+    "brand": "Razer",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories16_1.jpg",
+      "https://example.com/gamingaccessories16_2.jpg"
+    ],
+    "price": 36239,
+    "originalPrice": 44707,
+    "discount": 19,
+    "rating": 4.7,
+    "totalReviews": 1461,
+    "stock": 50,
+    "seller": "Razer Store",
+    "specifications": {
+      "RAM": "4GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 36239,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 35384,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HyperX Gaming Accessories 17",
+    "brand": "HyperX",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories17_1.jpg",
+      "https://example.com/gamingaccessories17_2.jpg"
+    ],
+    "price": 54964,
+    "originalPrice": 61433,
+    "discount": 11,
+    "rating": 4.4,
+    "totalReviews": 1876,
+    "stock": 13,
+    "seller": "HyperX Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 54964,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 54711,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Razer Gaming Accessories 18",
+    "brand": "Razer",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories18_1.jpg",
+      "https://example.com/gamingaccessories18_2.jpg"
+    ],
+    "price": 98408,
+    "originalPrice": 105457,
+    "discount": 7,
+    "rating": 4.5,
+    "totalReviews": 2807,
+    "stock": 72,
+    "seller": "Razer Store",
+    "specifications": {
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 98408,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 97412,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "HyperX Gaming Accessories 19",
+    "brand": "HyperX",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories19_1.jpg",
+      "https://example.com/gamingaccessories19_2.jpg"
+    ],
+    "price": 116155,
+    "originalPrice": 118648,
+    "discount": 2,
+    "rating": 4.3,
+    "totalReviews": 3342,
+    "stock": 9,
+    "seller": "HyperX Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 116155,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 115179,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "HyperX Gaming Accessories 20",
+    "brand": "HyperX",
+    "category": "Gaming Accessories",
+    "description": "High quality Gaming Accessories.",
+    "images": [
+      "https://example.com/gamingaccessories20_1.jpg",
+      "https://example.com/gamingaccessories20_2.jpg"
+    ],
+    "price": 116728,
+    "originalPrice": 119364,
+    "discount": 2,
+    "rating": 4.4,
+    "totalReviews": 4677,
+    "stock": 51,
+    "seller": "HyperX Store",
+    "specifications": {
+      "RAM": "8GB",
+      "Storage": "512GB",
+      "Warranty": "1 Year"
+    },
+    "aiTags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "platforms": [
+      {
+        "name": "Amazon",
+        "price": 116728,
+        "url": "https://amazon.in"
+      },
+      {
+        "name": "Flipkart",
+        "price": 115822,
+        "url": "https://flipkart.com"
+      }
+    ],
+    "isFeatured": false
+  }
+]

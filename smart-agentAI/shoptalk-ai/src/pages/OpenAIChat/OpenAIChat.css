@@ -1,0 +1,218 @@
+/* =========================================
+   ShopTalk AI - OpenAI Chat
+=========================================*/
+
+.openai-chat-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.openai-chat-hero{
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.openai-chat-hero span{
+  display:inline-flex;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.openai-chat-hero h1{
+  max-width:860px;
+  margin:20px 0 14px;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+  font-weight:800;
+}
+
+.openai-chat-hero p{
+  max-width:760px;
+  color:#dbeafe;
+  font-size:18px;
+  line-height:1.8;
+}
+
+.openai-chat-state,
+.openai-chat-form,
+.openai-chat-messages{
+  margin-top:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.openai-chat-state{
+  padding:22px;
+  color:#334155;
+  font-weight:700;
+}
+
+.openai-chat-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.openai-chat-layout{
+  display:grid;
+  grid-template-columns:420px minmax(0,1fr);
+  gap:24px;
+  align-items:start;
+}
+
+.openai-chat-form{
+  padding:22px;
+}
+
+.openai-chat-form textarea{
+  width:100%;
+  min-height:240px;
+  resize:vertical;
+  border:1px solid #e5e7eb;
+  outline:0;
+  border-radius:8px;
+  padding:16px;
+  color:#111827;
+  font-size:15px;
+  line-height:1.7;
+}
+
+.openai-chat-controls{
+  margin-top:14px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+}
+
+.openai-chat-controls select,
+.openai-chat-controls input{
+  min-height:50px;
+  width:100%;
+  border:1px solid #e5e7eb;
+  outline:0;
+  border-radius:8px;
+  padding:0 14px;
+  color:#111827;
+  background:#fff;
+  font-size:14px;
+}
+
+.openai-chat-form button{
+  min-height:54px;
+  width:100%;
+  margin-top:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:0;
+  border-radius:8px;
+  background:#16a34a;
+  color:#fff;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.openai-chat-form button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+
+.openai-chat-messages{
+  min-height:520px;
+  padding:24px;
+}
+
+.openai-chat-empty{
+  min-height:420px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:14px;
+  color:#64748b;
+  text-align:center;
+}
+
+.openai-chat-empty svg{
+  width:70px;
+  height:70px;
+  padding:18px;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+}
+
+.openai-chat-message{
+  margin-bottom:16px;
+  padding:18px;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+  background:#f8fafc;
+}
+
+.openai-chat-message.assistant{
+  background:#eff6ff;
+  border-color:#bfdbfe;
+}
+
+.openai-chat-message strong{
+  display:inline-flex;
+  padding:6px 10px;
+  border-radius:8px;
+  background:#0f172a;
+  color:#fff;
+  font-size:13px;
+  text-transform:capitalize;
+}
+
+.openai-chat-message.assistant strong{
+  background:#2563eb;
+}
+
+.openai-chat-message pre{
+  margin-top:12px;
+  white-space:pre-wrap;
+  word-break:break-word;
+  color:#334155;
+  font-size:15px;
+  line-height:1.7;
+  font-family:inherit;
+}
+
+@media(max-width:1000px){
+
+  .openai-chat-layout{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:760px){
+
+  .openai-chat-page{
+    padding:90px 5% 70px;
+  }
+
+  .openai-chat-hero,
+  .openai-chat-form,
+  .openai-chat-messages{
+    padding:24px;
+  }
+
+}

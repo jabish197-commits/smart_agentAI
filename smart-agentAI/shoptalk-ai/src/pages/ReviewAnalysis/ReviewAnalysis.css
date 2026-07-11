@@ -1,0 +1,236 @@
+/* =========================================
+   ShopTalk AI - Review Analysis
+=========================================*/
+
+.review-analysis-page{
+  width:100%;
+  min-height:100vh;
+  padding:110px 8% 90px;
+  background:#f8fafc;
+  color:#111827;
+}
+
+.review-analysis-hero{
+  padding:42px;
+  border-radius:8px;
+  background:
+    linear-gradient(135deg,rgba(15,23,42,.96),rgba(37,99,235,.92)),
+    #0f172a;
+  color:#fff;
+  box-shadow:0 24px 70px rgba(15,23,42,.18);
+}
+
+.review-analysis-hero span{
+  display:inline-flex;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:8px;
+  background:rgba(255,255,255,.12);
+  font-size:14px;
+  font-weight:700;
+}
+
+.review-analysis-hero h1{
+  max-width:840px;
+  margin:20px 0 28px;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+  font-weight:800;
+}
+
+.review-analysis-form{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 150px;
+  gap:14px;
+  max-width:820px;
+}
+
+.review-analysis-form input{
+  min-height:58px;
+  width:100%;
+  border:0;
+  outline:0;
+  border-radius:8px;
+  padding:0 18px;
+  color:#111827;
+  font-size:16px;
+}
+
+.review-analysis-form button{
+  min-height:58px;
+  border:0;
+  border-radius:8px;
+  background:#16a34a;
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.review-analysis-form button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+
+.review-analysis-state,
+.review-analysis-result{
+  margin-top:24px;
+  border-radius:8px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  box-shadow:0 14px 36px rgba(15,23,42,.07);
+}
+
+.review-analysis-state{
+  padding:22px;
+  color:#334155;
+  font-weight:700;
+}
+
+.review-analysis-error{
+  border-color:#fecaca;
+  background:#fff1f2;
+  color:#be123c;
+}
+
+.review-analysis-result{
+  padding:26px;
+}
+
+.review-analysis-summary{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+}
+
+.review-analysis-icon{
+  width:62px;
+  height:62px;
+  flex:0 0 62px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:#eff6ff;
+  color:#2563eb;
+  font-size:28px;
+}
+
+.review-analysis-summary h2{
+  color:#0f172a;
+  font-size:28px;
+  line-height:1.25;
+  font-weight:800;
+}
+
+.review-analysis-summary p{
+  margin-top:10px;
+  color:#475569;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.review-analysis-metrics{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.review-analysis-metrics div{
+  padding:20px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#f8fafc;
+}
+
+.review-analysis-metrics strong{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  color:#0f172a;
+  font-size:24px;
+  font-weight:800;
+  text-transform:capitalize;
+}
+
+.review-analysis-metrics span{
+  display:block;
+  margin-top:8px;
+  color:#64748b;
+  font-size:14px;
+  font-weight:700;
+}
+
+.review-analysis-grid{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+
+.review-analysis-grid article,
+.review-analysis-advice{
+  padding:22px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:#fff;
+}
+
+.review-analysis-grid h3,
+.review-analysis-advice h3{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#111827;
+  font-size:20px;
+  font-weight:800;
+}
+
+.review-analysis-grid p,
+.review-analysis-advice p{
+  margin-top:14px;
+  color:#475569;
+  font-size:15px;
+  line-height:1.7;
+}
+
+.review-analysis-grid article:first-child h3{
+  color:#16a34a;
+}
+
+.review-analysis-grid article:last-child h3{
+  color:#dc2626;
+}
+
+.review-analysis-advice{
+  margin-top:24px;
+  background:#eff6ff;
+  border-color:#bfdbfe;
+}
+
+.review-analysis-advice h3{
+  color:#2563eb;
+}
+
+@media(max-width:760px){
+
+  .review-analysis-page{
+    padding:90px 5% 70px;
+  }
+
+  .review-analysis-hero{
+    padding:28px;
+  }
+
+  .review-analysis-form,
+  .review-analysis-metrics,
+  .review-analysis-grid{
+    grid-template-columns:1fr;
+  }
+
+  .review-analysis-summary{
+    flex-direction:column;
+  }
+
+}

@@ -1,0 +1,234 @@
+/* ==========================================
+   Testimonials Section
+========================================== */
+
+.testimonials{
+
+    width:100%;
+
+    padding:100px 8%;
+
+    background:#f8fafc;
+
+}
+
+.testimonials-container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+}
+
+.testimonial-header{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.testimonial-badge{
+
+    display:inline-block;
+
+    padding:12px 28px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:40px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.testimonial-header h2{
+
+    font-size:52px;
+
+    color:#0f172a;
+
+    margin-bottom:20px;
+
+    font-weight:800;
+
+}
+
+.testimonial-header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    color:#64748b;
+
+    line-height:34px;
+
+    font-size:20px;
+
+}
+
+.testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+@media(max-width:1000px){
+
+.testimonial-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.testimonials{
+
+padding:70px 25px;
+
+}
+
+.testimonial-header h2{
+
+font-size:38px;
+
+}
+
+.testimonial-header p{
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+.testimonial-grid{
+
+grid-template-columns:1fr;
+
+}
+/*==========================
+Carousel
+==========================*/
+
+.carousel{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.nav-btn{
+
+width:60px;
+
+height:60px;
+
+border:none;
+
+border-radius:50%;
+
+background:#2563eb;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+transition:.3s;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+.nav-btn:hover{
+
+background:#1d4ed8;
+
+transform:scale(1.1);
+
+}
+
+.dots{
+
+display:flex;
+
+justify-content:center;
+
+gap:12px;
+
+margin-top:35px;
+
+}
+
+.dot{
+
+width:14px;
+
+height:14px;
+
+border-radius:50%;
+
+background:#cbd5e1;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.dot.active{
+
+background:#2563eb;
+
+transform:scale(1.3);
+
+}
+
+@media(max-width:768px){
+
+.carousel{
+
+flex-direction:column;
+
+}
+
+.nav-btn{
+
+width:50px;
+
+height:50px;
+
+font-size:18px;
+
+}
+
+}
+
+}
